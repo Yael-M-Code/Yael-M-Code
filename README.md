@@ -13,7 +13,7 @@
 ---
 
 ### 👨‍💻 About Me
-- 🔭 I’m currently working on **[The Ring Discord Bot]([https://github.com/YOUR_USERNAME/REPO_NAME](https://github.com/Yael-M-Code/The-Ring-Discord-Bot))**
+- 🔭 I’m currently working on **[The Ring Discord Bot](https://github.com/Yael-M-Code/The-Ring-Discord-Bot)**
 - 🌱 I’m currently learning **Python but I want to learn C++**
 - 💬 Feel free to ask me about **Python, Discord, Web in general and Hackclub**
 - 📫 How to reach me: **Add me on Discord: Poufffffffff, and yes there is 8 f**
