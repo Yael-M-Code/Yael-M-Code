@@ -1,16 +1,40 @@
-## Hi there 👋
+<div align="center">
+  <!-- Header Banner or Greeting -->
+  <h1>Hi there, I'm Yaël 👋</h1>
+  <p><strong>High-School Student • Python and Mac enthusiast • Electronics lover</strong></p>
 
-<!--
-**Yael-M-Code/Yael-M-Code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <!-- Social & Visitor Badges -->
+  <p>
+    </a>
+    <img src="https://komarev.com/ghpvc/?username=Yael-M-Code&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  </p>
+</div>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 About Me
+- 🔭 I’m currently working on **[The Ring Discord Bot]([https://github.com/YOUR_USERNAME/REPO_NAME](https://github.com/Yael-M-Code/The-Ring-Discord-Bot))**
+- 🌱 I’m currently learning **Python but I want to learn C++**
+- 💬 Feel free to ask me about **Python, Discord, Web in general and Hackclub**
+- 📫 How to reach me: **Add me on Discord: Poufffffffff, and yes there is 8 f**
+
+---
+
+### 🛠️ Tech Stack & Tools
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,git,github,vscode&perline=6" alt="Tech Stack" />
+  </a>
+</p>
+
+---
+
+### 📊 GitHub Streaks
+
+
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Yael-M-Code&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+
