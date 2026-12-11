@@ -1,7 +1,7 @@
 <div align="center">
   <!-- Header Banner or Greeting -->
   <h1>Hi there, I'm Yaël 👋</h1>
-  <p><strong>High-School Student • Python and Mac enthusiast • Electronics lover</strong></p>
+  <p><strong>High-School Student • Rust and C++ enthusiast • Electronics lover</strong></p>
 
   <!-- Social & Visitor Badges -->
   <p>
