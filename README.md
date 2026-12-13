@@ -14,9 +14,12 @@
 
 ### 👨‍💻 About Me
 - 🔭 I’m currently working on **[The Ring Discord Bot](https://github.com/Yael-M-Code/The-Ring-Discord-Bot)**
-- 🌱 I’m currently learning **Python but I want to learn C++**
-- 💬 Feel free to ask me about **Python, Discord, Web in general and Hackclub**
-- 📫 How to reach me: **Add me on Discord: Poufffffffff, and yes there is 8 f**
+- 🌱 I’m currently learning **Python but I want to learn C++ or Rust**
+- 💬 Feel free to ask me about **Python, Discord and Hackclub**
+- 📫 How to reach me: **Add me on Discord or Slack: Poufffffffff, and yes there is 8 f**
+
+
+![Hackatime embed](https://github-readme-stats.hackclub.dev/api/wakatime?username=Pouffffffff&api_domain=hackatime.hackclub.com&theme=tokyonight&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8)
 
 ---
 
@@ -31,10 +34,9 @@
 
 ### 📊 GitHub Streaks
 
-
-
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Yael-M-Code&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
-![Hackatime embed](https://github-readme-stats.hackclub.dev/api/wakatime?username=Pouffffffff&api_domain=hackatime.hackclub.com&theme=tokyonight&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8)
+
+
